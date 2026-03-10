@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Классы - Гимназия №2</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                Гимназия №2
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="abt.html">О школе</a></li>
+                <li><a href="class.html" class="active">Классы</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+            </ul>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="page-header">
+            <h1>Наши классы</h1>
+            <div class="breadcrumbs">
+                <a href="index.html">Главная</a> / <span>Классы</span>
+            </div>
+        </header>
+
+        <section class="classes-content">
+            <div class="class-category">
+                <h2><i class="fas fa-child"></i> Начальная школа (1-4 классы)</h2>
+                <p>Программа включает основы всех предметов, развитие логики и творческих способностей.</p>
+                <a href="abt.html#teachers" class="class-link">Дополнительная информация →</a>
+            </div>
+            
+            <div class="class-category">
+                <h2><i class="fas fa-user-graduate"></i> Средняя школа (5-9 классы)</h2>
+                <p>Углубленное изучение предметов, подготовка к ОГЭ, профориентация.</p>
+                <a href="contact.html#schedule" class="class-link">Контакты и адреса →</a>
+            </div>
+            
+            <div class="class-category">
+                <h2><i class="fas fa-university"></i> Старшая школа (10-11 классы)</h2>
+                <p>Профильное обучение, подготовка к ЕГЭ, научно-исследовательская деятельность.</p>
+                <a href="contact.html#admission" class="class-link">Как поступить →</a>
+            </div>
+            
+            <div class="back-to-home">
+                <a href="index.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i>
+                    Вернуться на главную
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Другие разделы</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="abt.html">О школе</a></li>
+                        <li><a href="contact.html">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
